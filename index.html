@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Brochure: Tipos de Puentes</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Georgia, serif; background: #ddd; padding: 20px; }
+  h1 { text-align: center; font-size: 22px; margin-bottom: 20px; color: #333; }
+
+  .page {
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    margin: 0 auto 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    border: 1px solid #ccc;
+  }
+
+  .cara {
+    border: 1px solid #ccc;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .cara-header {
+    text-align: center;
+    padding: 10px 5px;
+    border-radius: 6px;
+    color: white;
+  }
+
+  .numero { font-size: 26px; font-weight: bold; opacity: 0.75; }
+  .tipo-nombre { font-size: 13px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; }
+
+  .imagen-placeholder {
+    width: 100%;
+    height: 90px;
+    background: #eee;
+    border: 2px dashed #aaa;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-size: 11px;
+    font-style: italic;
+  }
+
+  .sec-titulo {
+    font-size: 9px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #666;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 2px;
+    margin-top: 4px;
+  }
+
+  .sec-texto {
+    font-size: 10.5px;
+    line-height: 1.5;
+    color: #333;
+  }
+
+  .dato {
+    background: #fffbe6;
+    border-left: 3px solid #f0b429;
+    padding: 5px 7px;
+    border-radius: 0 4px 4px 0;
+    font-size: 10px;
+    font-style: italic;
+    color: #555;
+    margin-top: auto;
+  }
+
+  .c1 .cara-header { background: #2c5f8a; }
+  .c2 .cara-header { background: #8a3a2c; }
+  .c3 .cara-header { background: #2c7a4b; }
+  .c4 .cara-header { background: #6b2c8a; }
+  .c5 .cara-header { background: #8a6b2c; }
+  .c6 .cara-header { background: #1a6b7a; }
+
+  @media print { body { background: white; padding: 0; } }
+</style>
+</head>
+<body>
+<h1>Brochure: Tipos de Puentes</h1>
+
+<div class="page">
+  <div class="cara c1">
+    <div class="cara-header"><div class="numero">01</div><div class="tipo-nombre">Puentes Colgantes</div></div>
+    <div class="imagen-placeholder">[ Espacio para imagen / dibujo ]</div>
+    <div class="sec-titulo">Características principales</div>
+    <div class="sec-texto">El tablero se suspende de cables que cuelgan de altas torres. Son muy flexibles, permiten grandes luces y pueden oscilar con el viento.</div>
+    <div class="sec-titulo">Materiales</div>
+    <div class="sec-texto">Acero de alta resistencia (cables y tablero), hormigón armado (torres y cimentación).</div>
+    <div class="sec-titulo">Uso principal</div>
+    <div class="sec-texto">Vehicular y peatonal. Ideal para cruzar grandes ríos, estrechos o valles profundos.</div>
+    <div class="sec-titulo">Ejemplo real</div>
+    <div class="sec-texto"><strong>Golden Gate Bridge</strong> – EE.UU. (1937). Conectó San Francisco con el condado de Marin, eliminando la dependencia de los ferrís.</div>
+    <div class="dato">💡 Los cables del Golden Gate contienen ~80.000 km de alambre de acero — suficiente para rodear el Ecuador tres veces.</div>
+  </div>
+
+  <div class="cara c2">
+    <div class="cara-header"><div class="numero">02</div><div class="tipo-nombre">Puentes de Arco</div></div>
+    <div class="imagen-placeholder">[ Espacio para imagen / dibujo ]</div>
+    <div class="sec-titulo">Características principales</div>
+    <div class="sec-texto">La forma curva distribuye las cargas hacia los estribos laterales, trabajando a compresión. Son muy resistentes y estéticamente elegantes.</div>
+    <div class="sec-titulo">Materiales</div>
+    <div class="sec-texto">Piedra o ladrillo (históricos), hormigón armado, acero estructural o combinaciones mixtas.</div>
+    <div class="sec-titulo">Uso principal</div>
+    <div class="sec-texto">Vehicular, ferroviario y peatonal. Muy usados en zonas montañosas y orillas rocosas firmes.</div>
+    <div class="sec-titulo">Ejemplo real</div>
+    <div class="sec-texto"><strong>Puente del Gard</strong> – Francia (19 a.C.). Acueducto romano que llevó agua a Nîmes. Declarado Patrimonio de la Humanidad.</div>
+    <div class="dato">💡 Los romanos construyeron arcos de piedra sin cemento: solo la presión entre piezas los mantiene unidos desde hace 2000 años.</div>
+  </div>
+
+  <div class="cara c3">
+    <div class="cara-header"><div class="numero">03</div><div class="tipo-nombre">Puentes Atirantados</div></div>
+    <div class="imagen-placeholder">[ Espacio para imagen / dibujo ]</div>
+    <div class="sec-titulo">Características principales</div>
+    <div class="sec-texto">El tablero se sostiene con tirantes rectos anclados a una o más torres centrales. Son más rígidos que los colgantes y tienen diseño muy moderno.</div>
+    <div class="sec-titulo">Materiales</div>
+    <div class="sec-texto">Acero de alta resistencia (tirantes), hormigón pretensado (tablero y torres o pilones de acero).</div>
+    <div class="sec-titulo">Uso principal</div>
+    <div class="sec-texto">Vehicular y peatonal. Ideal cuando no pueden colocarse apoyos intermedios en grandes vanos.</div>
+    <div class="sec-titulo">Ejemplo real</div>
+    <div class="sec-texto"><strong>Puente Millau</strong> – Francia (2004). El viaducto de carretera más alto del mundo (343 m), aliviando la congestión entre París y el sur de Francia.</div>
+    <div class="dato">💡 El Puente Millau es más alto que la Torre Eiffel. Sus torres a veces quedan por encima de las nubes en días de niebla.</div>
+  </div>
+</div>
+
+<div class="page">
+  <div class="cara c4">
+    <div class="cara-header"><div class="numero">04</div><div class="tipo-nombre">Puentes de Vigas</div></div>
+    <div class="imagen-placeholder">[ Espacio para imagen / dibujo ]</div>
+    <div class="sec-titulo">Características principales</div>
+    <div class="sec-texto">El más simple y frecuente. El tablero descansa sobre vigas horizontales apoyadas en pilas o estribos. Trabajan a flexión y son económicos.</div>
+    <div class="sec-titulo">Materiales</div>
+    <div class="sec-texto">Hormigón armado o pretensado, acero laminado, madera (puentes rurales pequeños), o combinaciones mixtas.</div>
+    <div class="sec-titulo">Uso principal</div>
+    <div class="sec-texto">Vehicular, ferroviario y peatonal. Son los más usados en autopistas, pasos a nivel y puentes urbanos cortos.</div>
+    <div class="sec-titulo">Ejemplo real</div>
+    <div class="sec-texto"><strong>Lake Pontchartrain Causeway</strong> – EE.UU. (1956). Con 38,6 km fue el puente continuo más largo del mundo; redujo de horas a minutos el trayecto entre New Orleans y Mandeville.</div>
+    <div class="dato">💡 Desde el punto central del Causeway no se ve tierra en ninguna dirección — solo agua a 360 grados.</div>
+  </div>
+
+  <div class="cara c5">
+    <div class="cara-header"><div class="numero">05</div><div class="tipo-nombre">Puentes Móviles</div></div>
+    <div class="imagen-placeholder">[ Espacio para imagen / dibujo ]</div>
+    <div class="sec-titulo">Características principales</div>
+    <div class="sec-texto">Diseñados para moverse y dejar pasar embarcaciones. Pueden ser basculantes (se elevan), giratorios (rotan) o levadizos. Combinan ingeniería civil y mecánica.</div>
+    <div class="sec-titulo">Materiales</div>
+    <div class="sec-texto">Acero estructural (partes móviles), hormigón armado (bases), sistemas hidráulicos y eléctricos para el movimiento.</div>
+    <div class="sec-titulo">Uso principal</div>
+    <div class="sec-texto">Vehicular y peatonal en zonas portuarias o canales donde coexisten el tráfico fluvial y el terrestre.</div>
+    <div class="sec-titulo">Ejemplo real</div>
+    <div class="sec-texto"><strong>Tower Bridge</strong> – Londres, Reino Unido (1894). Puente basculante sobre el Támesis que permite el paso de barcos sin bloquear el puerto más activo de su época.</div>
+    <div class="dato">💡 El Tower Bridge se abre unas 800 veces al año. Originalmente funcionaba con vapor y necesitaba 80 operarios para abrirse.</div>
+  </div>
+
+  <div class="cara c6">
+    <div class="cara-header"><div class="numero">06</div><div class="tipo-nombre">Puentes Peatonales Innovadores</div></div>
+    <div class="imagen-placeholder">[ Espacio para imagen / dibujo ]</div>
+    <div class="sec-titulo">Características principales</div>
+    <div class="sec-texto">Exclusivos para peatones y ciclistas, priorizan la estética y la sostenibilidad. Pueden ser curvos, en espiral o con suelo de vidrio. Buscan la experiencia del usuario.</div>
+    <div class="sec-titulo">Materiales</div>
+    <div class="sec-texto">Acero corten, madera tratada, vidrio templado, plástico reciclado, bambú y fibra de carbono para estructuras ligeras.</div>
+    <div class="sec-titulo">Uso principal</div>
+    <div class="sec-texto">Exclusivamente peatonal y ciclista. Conectan barrios, parques y riberas urbanas, promoviendo movilidad sostenible.</div>
+    <div class="sec-titulo">Ejemplo real</div>
+    <div class="sec-texto"><strong>Slauerhoffbrug</strong> – Países Bajos (2000). "Puente volador" que se lanza sobre el canal cuando pasan barcos, conectando peatones en zona portuaria activa.</div>
+    <div class="dato">💡 En China existe un puente peatonal de bambú de 100 m tan flexible que oscila suavemente con cada paso, como caminar en el aire.</div>
+  </div>
+</div>
+
+</body>
+</html>
